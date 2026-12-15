@@ -74,3 +74,4 @@ They are not deleted by the installer, but they are no longer read from the old 
 Skylum and Noiseless AI are trademarks of Skylum Software. Names of cameras, raw formats, and host applications referenced here belong to their respective owners and are used only to describe file compatibility. Feature availability can differ by host application version and camera model.
 
 <!-- m:5c2cc79f8c -->
+
